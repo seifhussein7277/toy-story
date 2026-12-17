@@ -866,3 +866,113 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+.site-footer {
+    margin-top: 60px;
+    background: rgba(10, 22, 46, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 2px solid rgba(255, 204, 0, 0.25);
+    color: rgb(209, 226, 243);
+}
+
+.footer-container {
+    width: 100%;
+    padding: 60px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-brand {
+    flex: 1;
+    text-align: left;
+    max-width: 350px;
+}
+
+.footer-logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: rgb(255, 204, 0);
+    letter-spacing: 1.5px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.footer-tagline {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgb(185, 205, 225);
+}
+
+.footer-heading {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.20rem;
+    color: white;
+    margin-bottom: 14px;
+}
+
+.footer-links {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: rgb(209, 226, 243);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: rgb(0, 255, 102);
+    transform: translateY(-4px);
+}
+
+.footer-quote-box {
+    flex: 1;
+    text-align: right;
+    max-width: 350px;
+}
+
+.footer-quote {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1rem;
+    color: rgb(255, 204, 0);
+    margin-bottom: 8px;
+}
+
+.footer-subnote {
+    font-size: 1rem;
+    color: rgb(160, 185, 210);
+}
+
+@media (max-width: 750px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-quote-box {
+        text-align: center;
+        max-width: 100%;
+    }
+}
